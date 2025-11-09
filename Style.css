@@ -1,0 +1,100 @@
+/*stye.css file is here Thats my first Text Decoretaion model*/
+@import url("https://fonts.googleapis.com/css2?family=Rufina:wght@400;700&display=swap");
+@font-face {
+  font-family: Youngserif_Tamilan;
+  src: url(./YoungSerif-Regular.ttf);
+}
+h1 {
+  padding: 30px;
+  background-color: rgb(54, 0, 54);
+  color: yellow;
+  text-shadow: 3px 4px 5px rgb(241, 225, 1);
+  text-align: center;
+  text-decoration-line: underline;
+  font-style: oblique;
+  font-family: Rufina;
+  position: sticky;
+  top: 20px;
+  z-index: 10;
+}
+
+p {
+  padding: 0px;
+  text-align-last: left;
+  color: darkblue;
+  text-decoration-line: none;
+  text-transform: capitalize;
+  text-indent: 20px;
+  font-family: Nunito, sans-serif;
+  position: relative;
+  left: 120px;
+}
+h3 {
+  padding: 0px;
+  color: red;
+  font-family: "Youngserif_Tamilan", serif;
+  position: relative;
+  left: 120px;
+}
+
+h4 {
+  color: darkorchid;
+  font-family: Rufina;
+  text-align: center;
+}
+.two {
+  text-align: center;
+  color: rgb(255, 255, 255);
+  background-color: black;
+  padding: 20px;
+  margin: auto;
+}
+.one {
+  text-align: center;
+  color: darkmagenta;
+  font-family: monospace;
+}
+
+.navbar ul {
+  /*naviation bar */
+  text-decoration: none;
+  text-transform: none;
+  text-align: left;
+  padding-bottom: 2500px;
+  padding: right 250px;
+  padding-top: 0px;
+  background-color: rgb(36, 0, 30);
+  position: fixed;
+  top: 10px;
+  list-style-type: none;
+  z-index: 10;
+}
+.navbar li {
+  text-align: left;
+  text-transform: capitalize;
+  text-decoration: none;
+  text-size-adjust: 20px;
+  line-height: 60px;
+  position: relative;
+  top: 150px;
+  left: -20px;
+  color: whitesmoke;
+  font-family: fantasy;
+  font-style: oblique;
+  font-style: regular;
+  z-index: 5;
+}
+footer {
+  margin: auto;
+  border: 2px dotted red;
+  padding-bottom: 2px;
+  background-color: azure;
+  position: sticky;
+  top: 40px;
+  z-index: 3;
+}
+.rsb {
+  position: absolute;
+  right: 2px;
+  bottom: 80px;
+}
